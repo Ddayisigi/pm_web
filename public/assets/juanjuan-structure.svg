@@ -1,0 +1,219 @@
+<svg width="1800" height="1180" viewBox="0 0 1800 1180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="240" y1="120" x2="1560" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8F1"/>
+      <stop offset="1" stop-color="#FFF3E4"/>
+    </linearGradient>
+    <linearGradient id="titleGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFE4BF"/>
+      <stop offset="1" stop-color="#FFD499"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="160%" filterUnits="objectBoundingBox">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#E6B26B" flood-opacity="0.2"/>
+    </filter>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="160%" filterUnits="objectBoundingBox">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#E9B777" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .title {
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        font-size: 64px;
+        font-weight: 700;
+        fill: #4F2D13;
+      }
+      .subtitle {
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        font-size: 24px;
+        font-weight: 500;
+        fill: #8C5A2B;
+      }
+      .rootText {
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        font-size: 34px;
+        font-weight: 700;
+        fill: #4A2B13;
+      }
+      .nodeTitle {
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        fill: #4A2B13;
+      }
+      .cardText {
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        font-size: 17px;
+        font-weight: 500;
+        fill: #59371C;
+      }
+      .line {
+        stroke: #F39A2D;
+        stroke-width: 4;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .dot {
+        fill: #F39A2D;
+      }
+      .smallPaw {
+        fill: #F6C996;
+        opacity: 0.8;
+      }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1180" rx="32" fill="url(#bgGradient)"/>
+  <circle cx="240" cy="160" r="180" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="1570" cy="180" r="150" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="1430" cy="980" r="220" fill="#FFFFFF" opacity="0.3"/>
+
+  <path d="M0 1080C120 1010 250 1000 390 1036C520 1070 670 1104 860 1086C1060 1066 1210 989 1380 989C1560 989 1685 1036 1800 1102V1180H0V1080Z" fill="#FFF7ED"/>
+  <path d="M0 1124C120 1082 240 1074 365 1096C504 1120 676 1158 890 1136C1090 1116 1254 1048 1440 1054C1576 1058 1690 1100 1800 1148V1180H0V1124Z" fill="#FFF0DB" opacity="0.85"/>
+
+  <text x="900" y="110" text-anchor="middle" class="title">卷猫助手｜功能结构示意图</text>
+  <text x="900" y="162" text-anchor="middle" class="subtitle">微信小程序信息架构 / MVP 功能树</text>
+
+  <circle cx="520" cy="154" r="5" fill="#F39A2D"/>
+  <circle cx="1280" cy="154" r="5" fill="#F39A2D"/>
+  <circle cx="1335" cy="112" r="10" class="smallPaw"/>
+  <circle cx="1352" cy="98" r="8" class="smallPaw"/>
+  <circle cx="1369" cy="108" r="8" class="smallPaw"/>
+  <circle cx="1345" cy="126" r="18" class="smallPaw"/>
+
+  <g filter="url(#softShadow)">
+    <rect x="690" y="215" width="420" height="110" rx="24" fill="url(#titleGradient)" stroke="#F39A2D" stroke-width="3"/>
+  </g>
+  <text x="900" y="282" text-anchor="middle" class="rootText">卷猫助手</text>
+
+  <path class="line" d="M900 325V378"/>
+  <circle class="dot" cx="900" cy="378" r="8"/>
+  <path class="line" d="M230 430H1570"/>
+
+  <path class="line" d="M230 430V450"/>
+  <path class="line" d="M560 430V450"/>
+  <path class="line" d="M845 430V450"/>
+  <path class="line" d="M1125 430V450"/>
+  <path class="line" d="M1570 430V450"/>
+
+  <circle class="dot" cx="230" cy="450" r="10"/>
+  <circle class="dot" cx="560" cy="450" r="10"/>
+  <circle class="dot" cx="845" cy="450" r="10"/>
+  <circle class="dot" cx="1125" cy="450" r="10"/>
+  <circle class="dot" cx="1570" cy="450" r="10"/>
+
+  <!-- Top-level nodes -->
+  <g filter="url(#cardShadow)">
+    <rect x="85" y="460" width="290" height="110" rx="22" fill="#FFFDF8" stroke="#F0BE7B" stroke-width="3"/>
+    <rect x="415" y="460" width="290" height="110" rx="22" fill="#FFFDF8" stroke="#F0BE7B" stroke-width="3"/>
+    <rect x="700" y="460" width="290" height="110" rx="22" fill="#FFFDF8" stroke="#F0BE7B" stroke-width="3"/>
+    <rect x="980" y="460" width="290" height="110" rx="22" fill="#FFFDF8" stroke="#F0BE7B" stroke-width="3"/>
+    <rect x="1425" y="460" width="290" height="110" rx="22" fill="#FFFDF8" stroke="#F0BE7B" stroke-width="3"/>
+  </g>
+
+  <text x="230" y="530" text-anchor="middle" class="nodeTitle">首页</text>
+  <text x="560" y="530" text-anchor="middle" class="nodeTitle">生成页</text>
+  <text x="845" y="530" text-anchor="middle" class="nodeTitle">答题页</text>
+  <text x="1125" y="530" text-anchor="middle" class="nodeTitle">结果页</text>
+  <text x="1570" y="530" text-anchor="middle" class="nodeTitle">我的页</text>
+
+  <!-- Home -->
+  <path class="line" d="M115 570V870"/>
+  <path class="line" d="M115 650H150"/>
+  <path class="line" d="M115 730H150"/>
+  <path class="line" d="M115 810H150"/>
+  <path class="line" d="M115 890H150"/>
+  <rect x="150" y="616" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="150" y="696" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="150" y="776" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="150" y="856" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <text x="260" y="651" text-anchor="middle" class="cardText">上传资料入口</text>
+  <text x="260" y="731" text-anchor="middle" class="cardText">输入试卷码</text>
+  <text x="260" y="811" text-anchor="middle" class="cardText">最近记录恢复</text>
+  <text x="260" y="891" text-anchor="middle" class="cardText">状态反馈</text>
+
+  <!-- Generate -->
+  <path class="line" d="M445 570V950"/>
+  <path class="line" d="M445 630H480"/>
+  <path class="line" d="M445 700H480"/>
+  <path class="line" d="M445 770H480"/>
+  <path class="line" d="M445 840H480"/>
+  <path class="line" d="M445 910H480"/>
+  <rect x="480" y="596" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="480" y="666" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="480" y="736" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="480" y="806" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="480" y="876" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <text x="590" y="631" text-anchor="middle" class="cardText">资料信息承接</text>
+  <text x="590" y="701" text-anchor="middle" class="cardText">文本解析提示</text>
+  <text x="590" y="771" text-anchor="middle" class="cardText">题型数量配置</text>
+  <text x="590" y="841" text-anchor="middle" class="cardText">AI 生成试卷</text>
+  <text x="590" y="911" text-anchor="middle" class="cardText">试卷码生成</text>
+
+  <!-- Answer -->
+  <path class="line" d="M730 570V950"/>
+  <path class="line" d="M730 630H765"/>
+  <path class="line" d="M730 700H765"/>
+  <path class="line" d="M730 770H765"/>
+  <path class="line" d="M730 840H765"/>
+  <path class="line" d="M730 910H765"/>
+  <rect x="765" y="596" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="765" y="666" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="765" y="736" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="765" y="806" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="765" y="876" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <text x="875" y="631" text-anchor="middle" class="cardText">试卷加载</text>
+  <text x="875" y="701" text-anchor="middle" class="cardText">题目展示</text>
+  <text x="875" y="771" text-anchor="middle" class="cardText">在线作答</text>
+  <text x="875" y="841" text-anchor="middle" class="cardText">未答提醒</text>
+  <text x="875" y="911" text-anchor="middle" class="cardText">提交判分</text>
+
+  <!-- Result -->
+  <path class="line" d="M1010 570V950"/>
+  <path class="line" d="M1010 630H1045"/>
+  <path class="line" d="M1010 700H1045"/>
+  <path class="line" d="M1010 770H1045"/>
+  <path class="line" d="M1010 840H1045"/>
+  <path class="line" d="M1010 910H1045"/>
+  <rect x="1045" y="596" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="1045" y="666" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="1045" y="736" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="1045" y="806" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="1045" y="876" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <text x="1155" y="631" text-anchor="middle" class="cardText">成绩总览</text>
+  <text x="1155" y="701" text-anchor="middle" class="cardText">逐题反馈</text>
+  <text x="1155" y="771" text-anchor="middle" class="cardText">标准答案</text>
+  <text x="1155" y="841" text-anchor="middle" class="cardText">题目解析</text>
+  <text x="1155" y="911" text-anchor="middle" class="cardText">报告摘要</text>
+
+  <!-- Mine -->
+  <path class="line" d="M1455 570V950"/>
+  <path class="line" d="M1455 630H1490"/>
+  <path class="line" d="M1455 700H1490"/>
+  <path class="line" d="M1455 770H1490"/>
+  <path class="line" d="M1455 840H1490"/>
+  <path class="line" d="M1455 910H1490"/>
+  <rect x="1490" y="596" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="1490" y="666" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="1490" y="736" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="1490" y="806" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <rect x="1490" y="876" width="220" height="56" rx="16" fill="#FFFDF9" stroke="#F3C68D" stroke-width="2"/>
+  <text x="1600" y="631" text-anchor="middle" class="cardText">微信身份绑定</text>
+  <text x="1600" y="701" text-anchor="middle" class="cardText">用户信息</text>
+  <text x="1600" y="771" text-anchor="middle" class="cardText">资料记录</text>
+  <text x="1600" y="841" text-anchor="middle" class="cardText">试卷记录</text>
+  <text x="1600" y="911" text-anchor="middle" class="cardText">报告记录</text>
+
+  <!-- Corner decorations -->
+  <g opacity="0.75">
+    <circle cx="92" cy="1032" r="22" fill="#FFD7AD"/>
+    <circle cx="72" cy="1010" r="10" fill="#FFD7AD"/>
+    <circle cx="96" cy="998" r="9" fill="#FFD7AD"/>
+    <circle cx="118" cy="1008" r="9" fill="#FFD7AD"/>
+    <circle cx="120" cy="1080" r="6" fill="#F5C58E"/>
+    <circle cx="1696" cy="1044" r="18" fill="#FFD7AD"/>
+    <circle cx="1678" cy="1024" r="8" fill="#FFD7AD"/>
+    <circle cx="1700" cy="1012" r="7" fill="#FFD7AD"/>
+    <circle cx="1718" cy="1022" r="7" fill="#FFD7AD"/>
+  </g>
+
+  <text x="900" y="1096" text-anchor="middle" class="subtitle">聚焦 MVP：资料上传 → AI 出题 → 试卷码答题 → 即时判分 → 结果反馈</text>
+</svg>
