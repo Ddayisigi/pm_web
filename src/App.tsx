@@ -65,6 +65,8 @@ interface Project {
   colorAccent: string; // Warm pastel blob color
   colorAccentSecondary: string; // Secondary soft blob
   svgShape: "user-centric" | "system-mesh" | "data-loop" | "growth-curve" | "audio-node" | "canvas-art";
+  projectUrl?: string;
+  projectUrlLabel?: string;
 }
 
 const PROJECTS_DATA: Project[] = [
@@ -89,7 +91,9 @@ const PROJECTS_DATA: Project[] = [
     businessImpact: "验证 AI 在学习场景里的价值不在于炫技，而在于缩短从资料到练习的路径成本。",
     colorAccent: "rgba(242, 220, 194, 0.82)",
     colorAccentSecondary: "rgba(250, 236, 215, 0.74)",
-    svgShape: "user-centric"
+    svgShape: "user-centric",
+    projectUrl: "https://fcn870oy7nsg.feishu.cn/wiki/VmWjw4Tutiv6nfkrJAnc0Nmdnzf",
+    projectUrlLabel: "查看项目文档"
   },
   {
     id: "proj-02",
@@ -2000,6 +2004,18 @@ export default function App() {
                             <span>支持此成果</span>
                             <span className="font-bold text-[var(--text-charcoal)]/40 border-l border-neutral-200 pl-1.5 ml-0.5">{likes[focusedProject.id]}</span>
                           </button>
+                          {focusedProject.projectUrl && (
+                            <a
+                              href={focusedProject.projectUrl}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="flex items-center gap-2 text-[10.5px] px-3.5 py-2 rounded-xl border border-neutral-200 hover:border-neutral-300 text-neutral-600 hover:text-brand-primary font-mono transition-all bg-brand-card"
+                              title={focusedProject.projectUrlLabel ?? "打开项目链接"}
+                            >
+                              <ExternalLink size={11} />
+                              <span>{focusedProject.projectUrlLabel ?? "项目链接"}</span>
+                            </a>
+                          )}
                         </div>
 
                         <button
@@ -2562,6 +2578,17 @@ export default function App() {
             <div className="h-[1px] w-full bg-neutral-200 mt-6 mb-6"></div>
 
             <div className="flex justify-end gap-3">
+              {selectedDetailProject.projectUrl && (
+                <a
+                  href={selectedDetailProject.projectUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="px-5 py-2.5 rounded-full bg-neutral-100 hover:bg-neutral-200 text-[10px] font-bold uppercase tracking-widest transition-all text-[var(--text-charcoal)] flex items-center gap-2"
+                >
+                  <ExternalLink size={12} />
+                  <span>{selectedDetailProject.projectUrlLabel ?? "项目链接"}</span>
+                </a>
+              )}
               <button
                 onClick={(e) => {
                   handleLike(selectedDetailProject.id, e);
