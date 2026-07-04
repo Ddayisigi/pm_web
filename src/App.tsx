@@ -116,7 +116,9 @@ const PROJECTS_DATA: Project[] = [
     businessImpact: "验证资料问答产品的核心壁垒在于体验组织能力，而不是单点模型调用。",
     colorAccent: "rgba(216, 230, 255, 0.82)",
     colorAccentSecondary: "rgba(232, 240, 255, 0.7)",
-    svgShape: "system-mesh"
+    svgShape: "system-mesh",
+    projectUrl: "https://fcn870oy7nsg.feishu.cn/wiki/J3ZPwTYKai6nElkDwEfczbvKnfg",
+    projectUrlLabel: "查看项目文档"
   },
   {
     id: "proj-03",
